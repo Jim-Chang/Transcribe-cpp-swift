@@ -3,16 +3,16 @@
 This package mirrors the official Swift bindings from
 [`handy-computer/transcribe.cpp`](https://github.com/handy-computer/transcribe.cpp).
 
-- Package release: `0.4.0`
-- Runtime version: `0.4.0`
-- Source tag: [`v0.4.0`](https://github.com/handy-computer/transcribe.cpp/releases/tag/v0.4.0)
-- Source commit: `f1dcd15858c4bbba87ca97862b4e448b2cf15b8f`
-- Source commit message: `release: 0.4.0 (#204)`
+- Package release: `0.6.0`
+- Runtime version: `0.6.0`
+- Source tag: [`v0.6.0`](https://github.com/handy-computer/transcribe.cpp/releases/tag/v0.6.0)
+- Source commit: `fcdf11ce393741db1bf7a84c9d3b6d74c6684866`
+- Source commit message: `Add Cohere Transcribe 2 (cohere_v2), release 0.6.0 (#318)`
 - Swift sources: `bindings/swift/Sources/TranscribeCpp`
 - Swift tests: `bindings/swift/Tests/TranscribeCppTests`
-- Release asset: [`TranscribeCpp.xcframework.zip`](https://github.com/handy-computer/transcribe.cpp/releases/download/v0.4.0/TranscribeCpp.xcframework.zip)
-  (10,205,009 bytes)
-- Asset checksum (SHA-256): `3da069d288b79475adb257e4425c7c00f7026a90d0ef06af2214b7355dcd0453`
+- Release asset: [`TranscribeCpp.xcframework.zip`](https://github.com/handy-computer/transcribe.cpp/releases/download/v0.6.0/TranscribeCpp.xcframework.zip)
+  (12,033,552 bytes)
+- Asset checksum (SHA-256): `f28118bb9223a5165319fff039af5ba0c8d645b55840ea9644c7d9ca88363ccd`
 
 The Swift sources, tests, and license files are copied unchanged. The binary is
 the release asset published by transcribe.cpp itself; this repository does not

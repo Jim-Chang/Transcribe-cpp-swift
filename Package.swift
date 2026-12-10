@@ -12,11 +12,11 @@ let package = Package(
         .library(name: "TranscribeCpp", targets: ["TranscribeCpp"]),
     ],
     targets: [
-        // The official transcribe.cpp v0.4.0 release asset, unchanged.
+        // The official transcribe.cpp v0.6.0 release asset, unchanged.
         .binaryTarget(
             name: "CTranscribe",
-            url: "https://github.com/handy-computer/transcribe.cpp/releases/download/v0.4.0/TranscribeCpp.xcframework.zip",
-            checksum: "3da069d288b79475adb257e4425c7c00f7026a90d0ef06af2214b7355dcd0453"
+            url: "https://github.com/handy-computer/transcribe.cpp/releases/download/v0.6.0/TranscribeCpp.xcframework.zip",
+            checksum: "f28118bb9223a5165319fff039af5ba0c8d645b55840ea9644c7d9ca88363ccd"
         ),
         .target(
             name: "TranscribeCpp",
